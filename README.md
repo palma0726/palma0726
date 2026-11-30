@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hello I'm Pedro
+ I am a undergraduate student at UIC who is studying Computer Science (with a focus on software engineering). Some of my favorite technologies and languages I have worked with so far are VScode, Python, C, and C++. So far I am enjoying the journey of learning Computer Science and its many concepts like Data Structures and Algorithms, and the Mathematical foundation of Computer Science. 
+
+ Table of Contents:
+- 
 
 <!--
 **palma0726/palma0726** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
